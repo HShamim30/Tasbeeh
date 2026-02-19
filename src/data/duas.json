@@ -1,0 +1,242 @@
+[
+  {
+    "id": 1,
+    "name": "Subhanallah",
+    "arabic": "سُبْحَانَ اللهِ",
+    "transliteration": "Subhan Allah",
+    "translation": "Glory be to Allah",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 2,
+    "name": "Alhamdulillah",
+    "arabic": "الْحَمْدُ لِلَّهِ",
+    "transliteration": "Alhamdu lillah",
+    "translation": "All praise is due to Allah",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 3,
+    "name": "Allahu Akbar",
+    "arabic": "اللهُ أَكْبَرُ",
+    "transliteration": "Allahu Akbar",
+    "translation": "Allah is the Greatest",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 4,
+    "name": "La ilaha illallah",
+    "arabic": "لَا إِلَٰهَ إِلَّا اللهُ",
+    "transliteration": "La ilaha illallah",
+    "translation": "There is no deity except Allah",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 5,
+    "name": "Astaghfirullah",
+    "arabic": "أَسْتَغْفِرُ اللهَ",
+    "transliteration": "Astaghfirullah",
+    "translation": "I seek forgiveness from Allah",
+    "category": "Seeking Forgiveness"
+  },
+  {
+    "id": 6,
+    "name": "Subhanallahi wa bihamdihi",
+    "arabic": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+    "transliteration": "Subhan Allahi wa bihamdihi",
+    "translation": "Glory be to Allah and His is the praise",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 7,
+    "name": "Subhanallahil Azeem",
+    "arabic": "سُبْحَانَ اللهِ الْعَظِيمِ",
+    "transliteration": "Subhan Allahil Azeem",
+    "translation": "Glory be to Allah, the Magnificent",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 8,
+    "name": "La hawla wa la quwwata illa billah",
+    "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللهِ",
+    "transliteration": "La hawla wa la quwwata illa billah",
+    "translation": "There is no might nor power except with Allah",
+    "category": "Strength & Protection"
+  },
+  {
+    "id": 9,
+    "name": "Hasbunallahu wa ni'mal wakeel",
+    "arabic": "حَسْبُنَا اللهُ وَنِعْمَ الْوَكِيلُ",
+    "transliteration": "Hasbunallahu wa ni'mal wakeel",
+    "translation": "Allah is sufficient for us, and He is the best disposer of affairs",
+    "category": "Trust in Allah"
+  },
+  {
+    "id": 10,
+    "name": "Bismillah",
+    "arabic": "بِسْمِ اللهِ",
+    "transliteration": "Bismillah",
+    "translation": "In the name of Allah",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 11,
+    "name": "Allahumma salli ala Muhammad",
+    "arabic": "اللَّهُمَّ صَلِّ عَلَى مُحَمَّدٍ",
+    "transliteration": "Allahumma salli ala Muhammad",
+    "translation": "O Allah, send blessings upon Muhammad",
+    "category": "Salawat"
+  },
+  {
+    "id": 12,
+    "name": "Jazakallahu Khairan",
+    "arabic": "جَزَاكَ اللهُ خَيْرًا",
+    "transliteration": "Jazakallahu Khairan",
+    "translation": "May Allah reward you with goodness",
+    "category": "Gratitude"
+  },
+  {
+    "id": 13,
+    "name": "Innalillahi wa inna ilayhi raji'un",
+    "arabic": "إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ",
+    "transliteration": "Innalillahi wa inna ilayhi raji'un",
+    "translation": "Indeed we belong to Allah, and indeed to Him we will return",
+    "category": "Patience"
+  },
+  {
+    "id": 14,
+    "name": "Allahumma inni as'aluka al-jannah",
+    "arabic": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْجَنَّةَ",
+    "transliteration": "Allahumma inni as'aluka al-jannah",
+    "translation": "O Allah, I ask You for Paradise",
+    "category": "Dua"
+  },
+  {
+    "id": 15,
+    "name": "A'udhu billahi minash shaytanir rajeem",
+    "arabic": "أَعُوذُ بِاللهِ مِنَ الشَّيْطَانِ الرَّجِيمِ",
+    "transliteration": "A'udhu billahi minash shaytanir rajeem",
+    "translation": "I seek refuge in Allah from the accursed Satan",
+    "category": "Protection"
+  },
+  {
+    "id": 16,
+    "name": "Ya Rahman",
+    "arabic": "يَا رَحْمَٰنُ",
+    "transliteration": "Ya Rahman",
+    "translation": "O Most Merciful",
+    "category": "Names of Allah"
+  },
+  {
+    "id": 17,
+    "name": "Ya Raheem",
+    "arabic": "يَا رَحِيمُ",
+    "transliteration": "Ya Raheem",
+    "translation": "O Most Compassionate",
+    "category": "Names of Allah"
+  },
+  {
+    "id": 18,
+    "name": "Ya Ghaffar",
+    "arabic": "يَا غَفَّارُ",
+    "transliteration": "Ya Ghaffar",
+    "translation": "O Ever-Forgiving",
+    "category": "Names of Allah"
+  },
+  {
+    "id": 19,
+    "name": "Ya Razzaq",
+    "arabic": "يَا رَزَّاقُ",
+    "transliteration": "Ya Razzaq",
+    "translation": "O Provider",
+    "category": "Names of Allah"
+  },
+  {
+    "id": 20,
+    "name": "Ya Wadud",
+    "arabic": "يَا وَدُودُ",
+    "transliteration": "Ya Wadud",
+    "translation": "O Most Loving",
+    "category": "Names of Allah"
+  },
+  {
+    "id": 21,
+    "name": "Allahumma barik",
+    "arabic": "اللَّهُمَّ بَارِكْ",
+    "transliteration": "Allahumma barik",
+    "translation": "O Allah, bless it",
+    "category": "Blessings"
+  },
+  {
+    "id": 22,
+    "name": "Masha'Allah",
+    "arabic": "مَا شَاءَ اللهُ",
+    "transliteration": "Masha'Allah",
+    "translation": "What Allah has willed",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 23,
+    "name": "In sha Allah",
+    "arabic": "إِنْ شَاءَ اللهُ",
+    "transliteration": "In sha Allah",
+    "translation": "If Allah wills",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 24,
+    "name": "Tawakkaltu alallah",
+    "arabic": "تَوَكَّلْتُ عَلَى اللهِ",
+    "transliteration": "Tawakkaltu alallah",
+    "translation": "I put my trust in Allah",
+    "category": "Trust in Allah"
+  },
+  {
+    "id": 25,
+    "name": "Rabbana atina fid-dunya hasanah",
+    "arabic": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+    "transliteration": "Rabbana atina fid-dunya hasanatan wa fil-akhirati hasanatan wa qina adhaban-nar",
+    "translation": "Our Lord, give us good in this world and good in the Hereafter, and protect us from the torment of the Fire",
+    "category": "Quranic Dua"
+  },
+  {
+    "id": 26,
+    "name": "Rabbi zidni ilma",
+    "arabic": "رَبِّ زِدْنِي عِلْمًا",
+    "transliteration": "Rabbi zidni ilma",
+    "translation": "My Lord, increase me in knowledge",
+    "category": "Quranic Dua"
+  },
+  {
+    "id": 27,
+    "name": "Rabbighfirli",
+    "arabic": "رَبِّ اغْفِرْ لِي",
+    "transliteration": "Rabbighfirli",
+    "translation": "My Lord, forgive me",
+    "category": "Seeking Forgiveness"
+  },
+  {
+    "id": 28,
+    "name": "Subhanaka Allahumma wa bihamdika",
+    "arabic": "سُبْحَانَكَ اللَّهُمَّ وَبِحَمْدِكَ",
+    "transliteration": "Subhanaka Allahumma wa bihamdika",
+    "translation": "Glory and praise be to You, O Allah",
+    "category": "Prayer Dhikr"
+  },
+  {
+    "id": 29,
+    "name": "Allahu la ilaha illa Huwa",
+    "arabic": "اللهُ لَا إِلَٰهَ إِلَّا هُوَ",
+    "transliteration": "Allahu la ilaha illa Huwa",
+    "translation": "Allah, there is no deity except Him",
+    "category": "Daily Dhikr"
+  },
+  {
+    "id": 30,
+    "name": "Sayyidul Istighfar",
+    "arabic": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ خَلَقْتَنِي وَأَنَا عَبْدُكَ",
+    "transliteration": "Allahumma anta Rabbi la ilaha illa anta, khalaqtani wa ana abduka",
+    "translation": "O Allah, You are my Lord, there is no deity except You. You created me and I am Your servant",
+    "category": "Seeking Forgiveness"
+  }
+]

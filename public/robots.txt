@@ -1,0 +1,7 @@
+# Digital Tasbeeh - robots.txt
+# https://digitaltasbeeh.com
+
+User-agent: *
+Allow: /
+
+Sitemap: https://digitaltasbeeh.com/sitemap.xml
